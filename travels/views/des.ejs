@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sky Travels - Destinations</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #efefef;
+    }
+
+    header {
+      background: #0077cc;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: #005fa3;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 300px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px 0 10px;
+    }
+
+    .card p {
+      padding: 0 15px 15px;
+      color: #555;
+    }
+    main h2{
+    font-size: 3rem; 
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sky Travels✈️</h1>
+  </header>
+
+  <nav>
+    <a href="/index">Home</a>
+    <a href="/des">Destinations</a>
+    <a href="/contact">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Our Top Destinations</h2>
+    <div class="card-container">
+      <!-- Paris Card -->
+      <div class="card">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/15/6d/d6/paris.jpg?w=1400&h=1400&s=1" alt="Paris">
+        <h3>Paris</h3>
+        <p>Experience the romance of the City of Light.</p>
+      </div>
+
+      <!-- Maldives Card -->
+      <div class="card">
+        <img src="https://samudramaldives.com/wp-content/uploads/where-is-maldives-location-of-maldives-on-world-map.jpg" alt="Maldives">
+        <h3>Maldives</h3>
+        <p>Relax in tropical paradise with white sandy beaches.</p>
+      </div>
+
+      <!-- Tokyo Card -->
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOQmNpxrD9ccoxZ3Q23LOOE93wLr_tMR7LFQ&s" alt="Tokyo">
+        <h3>Tokyo</h3>
+        <p>Discover the blend of tradition and modern innovation.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
